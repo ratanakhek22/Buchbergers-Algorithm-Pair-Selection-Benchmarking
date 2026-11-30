@@ -83,10 +83,7 @@ cd Buchbergers-Algorithm-Pair-Selection-Benchmarking
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-pip install python-flint           # strongly recommended, see below
 ```
-
-**python-flint is recommended.** SymPy uses it automatically for coefficient arithmetic when it is installed: arithmetic mod 32003 then runs in C, and coefficients print as plain residues (`32002`) instead of `32002 mod 32003`. Results are identical either way, but timings are not comparable between a machine with python-flint and one without. Use the same setup on every machine whose timings you compare.
 
 Run all commands from the **repository root**, so that `main.py` can import `rules`.
 
@@ -452,7 +449,7 @@ The paper:
 - works through an example comparing First and Sugar
 - presents the benchmark results produced by this repository (Section 4)
 
-All results, tables and figures in Section 4 were produced with the code and scripts in this repository. <!-- Add the PDF to the repo (e.g. docs/paper.pdf) and link it here: [Read the paper](docs/paper.pdf) -->
+All results, tables and figures in Section 4 were produced with the code and scripts in this repository. Add the PDF to the repo (e.g. docs/paper.pdf) and link it here: [Read the paper](docs/paper.pdf)
 
 ## References
 
