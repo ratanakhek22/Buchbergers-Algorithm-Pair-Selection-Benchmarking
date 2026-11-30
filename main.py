@@ -159,7 +159,7 @@ def main():
     parser.add_argument("-o", "--order", type=str, default="lex", choices=ORDERS, help="Monomial order (default: lex).")
     parser.add_argument("-s", "--seed", type=int, default=0, help="Random seed, used by the random strategy (default: 0).")
     parser.add_argument("-c", "--criterion", type=int, default=0, choices=(0, 1), help="Whether to use 2 Criterion from CLO to eliminate pairs.")
-    parser.add_argument("-O", "--output", type=Path, default=DEFAULT_OUT, help="Output directory (default: scripts/output).")
+    parser.add_argument("-O", "--output", type=Path, default=DEFAULT_OUT, help="Output directory (default: output/).")
     parser.add_argument("-t", "--timeout", type=int, default=None, help="Max time for algorithm to run before terminating.")
     parser.add_argument("-p", "--paircutoff", type=int, default=None, help="Max number of pairs processed before terminating.")
     parser.add_argument("-R", "--rep", type=int, default=0, help="Repeat index for timing repeats (default: 0).")
