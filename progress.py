@@ -34,7 +34,7 @@ class Progress:
         B_show = [(i + 1, j + 1) for i, j in B[:self.k]]        # 1-based, like the paper
         rows = [
             f"pair {pair[0] + 1, pair[1] + 1}   processed {stats['pairs_processed']}"
-            f"   zero {stats['zero_reductions']}   adds {stats.get('polynomial_addition', 0)}",
+            f"   zero {stats['zero_reductions']}   adds {stats.get('poly_addition', 0)}",
             f"B ({len(B)}): {_preview(B_show, len(B))}",
             f"G ({len(G)}): {_preview(G[:self.k], len(G), self.poly_width)}",
         ]
